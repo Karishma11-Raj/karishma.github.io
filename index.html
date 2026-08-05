@@ -1,72 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Karishma Rajbhar - Resume</title>
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:'Segoe UI',sans-serif;line-height:1.6;background:#f4f4f9;color:#333;padding:20px}
-    .resume{max-width:800px;background:white;margin:auto;padding:40px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.1)}
-    h1{color:#2c3e50;font-size:2.5rem;text-align:center;margin-bottom:10px}
-    h2{color:#3498db;border-bottom:2px solid #3498db;padding-bottom:5px;margin:30px 0 15px 0;font-size:1.3rem}
-    .contact{text-align:center;color:#555;margin-bottom:25px}
-    .contact a{color:#3498db;text-decoration:none}
-    .item{margin-bottom:20px}
-    .item h3{color:#2c3e50;font-size:1.1rem;margin-bottom:5px}
-    .item .date{float:right;color:#888;font-size:.9rem;font-weight:normal}
-    .item p{color:#666;margin:5px 0}
-    .skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
-    .skills li{background:#e8f4fd;color:#3498db;padding:6px 14px;border-radius:20px;font-size:.9rem}
-    .btn{display:inline-block;background:#3498db;color:white;padding:12px 25px;border-radius:6px;text-decoration:none;margin-top:20px;font-weight:bold}
-    @media(max-width:600px){.item .date{float:none;display:block;margin-top:3px}h1{font-size:2rem}.resume{padding:25px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karishma Rajbhar - Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f0f2f5;color:#333;line-height:1.6}
+
+header{
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color:#fff;padding:60px 20px;text-align:center
+}
+header h1{font-size:40px;font-weight:700;margin-bottom:10px}
+header p{font-size:18px;opacity:0.9;margin:5px 0}
+
+.container{max-width:900px;margin:-30px auto 40px;padding:20px}
+
+.card{
+background:#fff;padding:30px;margin-bottom:25px;border-radius:15px;
+box-shadow:0 4px 20px rgba(0,0,0,0.08);transition:0.3s
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 8px 30px rgba(0,0,0,0.12)}
+
+h2{color:#667eea;font-size:24px;margin-bottom:15px;border-left:4px solid #667eea;padding-left:12px}
+
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color:#fff;padding:10px 18px;border-radius:25px;font-size:14px;font-weight:600
+}
+
+.contact a{
+display:block;color:#667eea;text-decoration:none;margin:8px 0;font-weight:500
+}
+.contact a:hover{text-decoration:underline}
+
+footer{text-align:center;padding:30px;color:#777;font-size:14px}
+</style>
 </head>
 <body>
-  <div class="resume">
-    <h1>Karishma Rajbhar</h1>
-    <p class="contact">
-      📧 <a href="mailto:rajbharkarishma454@gmail.com">rajbharkarishma454@gmail.com</a> | 
-      📍 Kalyan, Maharashtra <br>
-      💻 <a href="https://karishma11-raj.github.io" target="_blank">Portfolio</a> | 
-      🔗 <a href="https://linkedin.com/in/karishma-rajbhar" target="_blank">LinkedIn</a>
-    </p>
-    <h2>Career Objective</h2>
-    <p>Enthusiastic IT graduate from Kalyan seeking internship/entry-level opportunities in Web Development. Skilled in HTML, CSS, JavaScript with a strong passion for creating responsive websites and learning new technologies.</p>
-    <h2>Education</h2>
-    <div class="item">
-      <h3>University of Mumbai <span class="date">2023 - 2026</span></h3>
-      <p>Bachelor of Science in Information Technology | CGPA: 8.4/10</p>
-    </div>
-    <div class="item">
-      <h3>Birla College, Kalyan <span class="date">2021 - 2023</span></h3>
-      <p>HSC, Science Stream | Percentage: 83%</p>
-    </div>
-    <h2>Projects</h2>
-    <div class="item">
-      <h3>Personal Portfolio Website <span class="date">Sept 2026</span></h3>
-      <p>Designed and developed a responsive personal resume website using HTML5 & CSS3. Hosted on GitHub Pages.</p>
-      <p>🔗 <a href="https://karishma11-raj.github.io" target="_blank">Live Demo</a></p>
-    </div>
-    <div class="item">
-      <h3>Weather Dashboard <span class="date">Aug 2026</span></h3>
-      <p>Built a JavaScript web app that fetches real-time weather data using OpenWeather API. Features city search and 5-day forecast.</p>
-    </div>
-    <div class="item">
-      <h3>Student Management System <span class="date">July 2026</span></h3>
-      <p>Created a basic CRUD application using Python and MySQL to manage student records.</p>
-    </div>
-    <h2>Technical Skills</h2>
-    <ul class="skills">
-      <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>MySQL</li><li>Git & GitHub</li><li>Responsive Design</li><li>Bootstrap</li>
-    </ul>
-    <h2>Certifications</h2>
-    <div class="item">
-      <h3>Google Digital Garage - Fundamentals of Digital Marketing <span class="date">2025</span></h3>
-    </div>
-    <div class="item">
-      <h3>HackerRank - Python Basic <span class="date">2026</span></h3>
-    </div>
-  </div>
+
+<header>
+<h1>Karishma Rajbhar</h1>
+<p>BSc IT Student | Web Development Learner</p>
+<p>Mumbai, Maharashtra | Graduating 2026</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>About Me</h2>
+<p>I'm Karishma, a BSc IT student passionate about web development and coding. 
+Currently learning HTML, CSS, JavaScript, PHP and Python. I love creating clean, 
+responsive websites and I'm continuously upskilling to become a better developer.</p>
+</div>
+
+<div class="card">
+<h2>Skills</h2>
+<div class="skills">
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">PHP</span>
+<span class="skill">Python</span>
+</div>
+</div>
+
+<div class="card">
+<h2>Education</h2>
+<p><b>BSc Information Technology</b><br>
+Degree College<br>
+Expected Graduation: 2026</p>
+</div>
+
+<div class="card contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:rajbharkarishma454@gmail.com">rajbharkarishma454@gmail.com</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/karishma-rajbhar-294b44417" target="_blank">linkedin.com/in/karishma-rajbhar-294b44417</a></p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Karishma Rajbhar. All rights reserved.
+</footer>
+
 </body>
 </html>
